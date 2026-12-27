@@ -7,6 +7,14 @@
 !Scripts/
 !Scripts/**/
 !Scripts/**/*.cs
+!Assets/
+!Assets/**/
+!Assets/Models/**/*.fbx
+!Assets/Models/**/*.jpg
+!Assets/UI/*.png
+!Assets/SFX/**/*.wav
+!Assets/VFX/*.shader
+!Assets/BGM/*.mp3
 
 Packages/
 ProjectSettings/

@@ -3,7 +3,7 @@
 LAMPARA is an Android AR story game based on José Rizal's *El Filibusterismo*,
 made with Unity 6 (URP) and AR Foundation as a capstone project.
 
-This repository holds C# source code from the game.
+This repository holds C# source code, 3D models, interface art, sound and music from the game.
 
 ## Code guide
 
@@ -24,6 +24,16 @@ This repository holds C# source code from the game.
 | `Scripts/AR` | AR support check, notice cards, image tracking, hunt display and dust effect |
 | `Scripts/Auth`, `Core`, `Player`, `SceneFlow` | Sign-in page visuals and small helpers |
 | `Scripts/Editor` | Unity editor tools that build maps, render portraits and check data |
+
+## Assets
+
+| Folder | What to look at |
+|---|---|
+| `Assets/Models` | Artifact models with their textures |
+| `Assets/UI` | Interface art: brass buttons, medals, seals and icons |
+| `Assets/SFX` | Interface sounds and cutscene Foley |
+| `Assets/VFX` | The tutorial spotlight shader |
+| `Assets/BGM` | An excerpt of the cutscene theme |
 
 ## Copyright
 
