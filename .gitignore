@@ -1,0 +1,17 @@
+# Track only the files listed here.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE
+!Scripts/
+!Scripts/**/
+!Scripts/**/*.cs
+
+Packages/
+ProjectSettings/
+UserSettings/
+Library/
+Plugins/
+*.unitypackage
+*.keystore
