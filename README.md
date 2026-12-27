@@ -1,9 +1,31 @@
 # LAMPARA™: Ang Pagbabalik ni Simoun
 
-LAMPARA is an Android AR story game based on José Rizal's *El Filibusterismo*,
-made with Unity 6 (URP) and AR Foundation as a capstone project.
+**An Augmented Reality–Based Interactive Narrative Adventure Featuring Simoun in El Filibusterismo**
+
+LAMPARA is an educational Android game based on José Rizal's *El Filibusterismo*. You
+play as Simoun, the disguised jeweler, through conversations, choices and artifacts
+found in augmented reality. It is a capstone project of STI College – General Santos,
+Bachelor of Science in Information Technology.
 
 This repository holds C# source code, 3D models, interface art, sound and music from the game.
+
+## The game
+
+- **Story:** 7 Main Quests and 20 Sub Quests, plus a prologue and a Tutorial
+- **Choices and Suspicion:** wrong answers raise Suspicion, and at 100 Simoun's cover is blown
+- **AR artifact hunt:** search your room, find the artifact and examine it for clues
+- **Book of Knowledge:** the novel's characters and artifacts in 3D
+- **Languages:** English, Filipino and Spanish
+
+## Built with
+
+Unity 6 (URP) · C# · AR Foundation · ARCore · Node.js · Express · MySQL
+
+## Developers
+
+- Michael M. Estrebilla · Lead Game Developer
+- Alexis M. Dela Peña · Lead Web and Backend Developer
+- Charmy King N. Sotaridona · Lead Asset Manager
 
 ## Code guide
 
